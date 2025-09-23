@@ -1,0 +1,8 @@
+@import "tailwindcss";
+:root {
+    --font-family: "Raleway", sans-serif;
+    --second-family: "Manrope", sans-serif;
+    --third-family: "Sansation", sans-serif;
+    --font3: "Inter", sans-serif;
+    --font4: "Montserrat", sans-serif;
+}
