@@ -4,7 +4,7 @@ import Navigation from '../../components/Navigation/Navigation'
 
 const Header = () => {
     return (
-        <div>
+        <div className='flex items-center gap-x-[159px]'>
             <Logo/>
             <Navigation/>
             

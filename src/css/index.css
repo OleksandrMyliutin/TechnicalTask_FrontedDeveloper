@@ -6,3 +6,7 @@
     --font3: "Inter", sans-serif;
     --font4: "Montserrat", sans-serif;
 }
+
+body{
+    background-image: url(../img/background.webp);
+}
